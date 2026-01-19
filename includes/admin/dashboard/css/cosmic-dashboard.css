@@ -1,0 +1,94 @@
+.cosmic_page .card {
+    border-color: #eee;
+    max-width: 100%;
+}
+
+.cosmic_settings_page .cosmic_settings_page_nav .nav-tab-wrapper {
+    border-color: #eee;
+    border-left: 1px solid #dee2e6;
+}
+
+.cosmic_settings_page .cosmic_settings_page_nav .nav-tab-wrapper a.nav-tab-active,
+.cosmic_settings_page .cosmic_settings_page_nav .nav-tab-wrapper a:hover {
+    background-color: #eaf3fb;
+    border-bottom-color: #eaf3fb;
+    color: #444242 !important;
+}
+
+.cosmic_settings_page .cosmic_settings_page_nav .nav-tab-wrapper a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 0;
+    margin-right: 0;
+    outline: none;
+    box-shadow: none;
+    border-width: 1px 1px 1px 0px;
+    border-style: solid;
+    border-image: initial;
+    border-color: #dee2e6;
+    padding: 10px 20px;
+    background-color: #ffffff;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content {
+    border-width: 0 1px 1px 1px;
+    border-style: solid;
+    border-color: #eee;
+    background-color: #fff;
+    display: inline-block;
+    width: 100%;
+    margin: 0;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content table tr.heading {
+    border-bottom: 1px dashed #eeeeee;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content table {
+    margin: 0;
+    padding: 0;
+    border-spacing: 0;
+    border-collapse: unset;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content table tr th,
+.cosmic_settings_page .cosmic_settings_page_content table tr td {
+    padding: 15px 20px;
+    border-bottom: 1px dashed #eee;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content table tr th,
+.cosmic_settings_page .cosmic_settings_page_content table tr td {
+    padding: 15px 20px;
+    border-bottom: 1px dashed #eee;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content table tr.submit p {
+    margin: 0;
+    padding: 0;
+}
+
+
+/*--------------------------- End Switch Field ------------------------------*/
+.cosmic_settings_page .cosmic_settings_page_content table select,
+.cosmic_settings_page .cosmic_settings_page_content table input[type="text"],
+.cosmic_settings_page .cosmic_settings_page_content table input[type="number"] {
+    min-width: 350px;
+    padding: 3px 10px;
+    border-radius: 2px;
+}
+
+.cosmic_settings_page .cosmic_settings_page_content table .heading th {
+    border-left: 4px solid black;
+    font-size: 16px;
+    padding: 12px 20px;
+    background-color: #eaf3fb;
+}
+
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
